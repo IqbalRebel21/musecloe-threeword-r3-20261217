@@ -1,5 +1,9 @@
 # Canary Died Screaming
 
+[![make.fun · u-kilnforge-auto-the-funniest-three-word-production-793ef318](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/IqbalRebel21/musecloe-threeword-r3-20261217/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/IqbalRebel21/musecloe-threeword-r3-20261217/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+
 [![make.fun bounty](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 [![rank](https://make.fun/badge/IqbalRebel21/musecloe-threeword-r3-20261217/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard)
 [![reward](https://make.fun/badge/IqbalRebel21/musecloe-threeword-r3-20261217/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard)
